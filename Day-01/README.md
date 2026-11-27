@@ -12,5 +12,5 @@ today i learned the basics of cloud computing and amazon web services (AWS) . i 
 i also learned about the four cloud service models : laas,paas,saas
  here i also understand the service and services like ec2,ebs etc
 
- ##learning outcome :
+ ## learning outcome :
  understood the basics of cloud computing , AWS ,and different cloud service models.
